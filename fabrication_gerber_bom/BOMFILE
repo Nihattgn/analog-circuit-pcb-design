@@ -1,0 +1,46 @@
+Partlist exported from C:/Users/HP/Documents/EAGLE/projects/23temmuzPCB/untitled.sch at 7/30/2025 8:48 AM
+
+Part Value        Device          Package      Description                POPULARITY SPICEPREFIX
+C1   1000u        C-EU075-052X106 C075-052X106 CAPACITOR, European symbol 4          C          
+C2   1000u        C-EU075-052X106 C075-052X106 CAPACITOR, European symbol 4          C          
+C3   3.3u         C-EU025-025X050 C025-025X050 CAPACITOR, European symbol 65         C          
+C4   1000u        C-EU075-052X106 C075-052X106 CAPACITOR, European symbol 4          C          
+C5   1000u        C-EU075-052X106 C075-052X106 CAPACITOR, European symbol 4          C          
+C6   3.3u         C-EU025-025X050 C025-025X050 CAPACITOR, European symbol 65         C          
+C7   3.3u         C-EU025-025X050 C025-025X050 CAPACITOR, European symbol 65         C          
+C8   1.5u         C-EU050-025X075 C050-025X075 CAPACITOR, European symbol 29         C          
+C9   3.3u         C-EU025-025X050 C025-025X050 CAPACITOR, European symbol 65         C          
+C10  1.5u         C-EU050-025X075 C050-025X075 CAPACITOR, European symbol 29         C          
+C11  1.5u         C-EU050-025X075 C050-025X075 CAPACITOR, European symbol 29         C          
+C12  150p         C-EU025-025X050 C025-025X050 CAPACITOR, European symbol 65         C          
+D1   1N4148DO35-7 1N4148DO35-7    DO35-7       DIODE                      58                    
+D2   1N4148DO35-7 1N4148DO35-7    DO35-7       DIODE                      58                    
+D3   1N4148DO35-7 1N4148DO35-7    DO35-7       DIODE                      58                    
+D4   1N4148DO35-7 1N4148DO35-7    DO35-7       DIODE                      58                    
+JP1               JP1E            JP1          JUMPER                     61                    
+JP2               JP1E            JP1          JUMPER                     61                    
+JP3               JP1E            JP1          JUMPER                     61                    
+JP4               JP4E            JP4          JUMPER                     15                    
+Q1   BD304        BD304           TO220        PNP Transistor             0                     
+R1   300k         R-EU_0207/10    0207/10      RESISTOR, European symbol  81         R          
+R2   33k          R-EU_0207/10    0207/10      RESISTOR, European symbol  81         R          
+R3   7.5k         R-EU_0207/10    0207/10      RESISTOR, European symbol  81         R          
+R4   220          R-EU_0207/10    0207/10      RESISTOR, European symbol  81         R          
+R5   470          R-EU_0207/10    0207/10      RESISTOR, European symbol  81         R          
+R6   33k          R-EU_0207/10    0207/10      RESISTOR, European symbol  81         R          
+R7   10k          R-EU_0207/10    0207/10      RESISTOR, European symbol  81         R          
+R8   1.2k         R-EU_0207/10    0207/10      RESISTOR, European symbol  81         R          
+R9   47           R-EU_0207/10    0207/10      RESISTOR, European symbol  81         R          
+R10  470          R-EU_0207/10    0207/10      RESISTOR, European symbol  81         R          
+R11  33k          R-EU_0207/10    0207/10      RESISTOR, European symbol  81         R          
+R12  150k         R-EU_0207/10    0207/10      RESISTOR, European symbol  81         R          
+R13  10           R-EU_0207/10    0207/10      RESISTOR, European symbol  81         R          
+R14  270          R-EU_0207/10    0207/10      RESISTOR, European symbol  81         R          
+R15  680          R-EU_0207/10    0207/10      RESISTOR, European symbol  81         R          
+R16  680          R-EU_0207/10    0207/10      RESISTOR, European symbol  81         R          
+R17  680          R-EU_0207/10    0207/10      RESISTOR, European symbol  81         R          
+R18  680          R-EU_0207/10    0207/10      RESISTOR, European symbol  81         R          
+T1   BC547        BC547           TO92         NPN TRANSISTOR             43                    
+T2   BC547        BC547           TO92         NPN TRANSISTOR             43                    
+T3   BC547        BC547           TO92         NPN TRANSISTOR             43                    
+T5   BD303        BD303           TO220        NPN TRANSISTOR             0                     
